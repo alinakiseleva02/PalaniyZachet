@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', 'Monaco', monospace;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c2c 0%, #2a4a35 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Стили для окна авторизации */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.auth-box {
+    background: #2d2d2d;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 350px;
+    text-align: center;
+    border: 2px solid #ffd700;
+}
+
+.auth-box h1 {
+    color: #ffd700;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 0 #8b4513;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 10px;
+    background: #3a3a3a;
+    border: none;
+    color: #ccc;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tab-btn.active {
+    background: #ffd700;
+    color: #2d2d2d;
+}
+
+.auth-form {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-form.active {
+    display: flex;
+}
+
+.auth-form input {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #3a3a3a;
+    color: #ffd700;
+    font-size: 16px;
+}
+
+.auth-form input::placeholder {
+    color: #888;
+}
+
+.auth-form button {
+    padding: 12px;
+    background: #ffd700;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.error-message {
+    color: #ff4444;
+    font-size: 12px;
+}
+
+/* Стили для игры */
+.game-container {
+    max-width: 1200px;
+    width: 100%;
+    background: #2d2d2d;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 2px solid #ffd700;
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ffd700;
+}
+
+.game-header h2 {
+    color: #ffd700;
+}
+
+.user-info {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    color: #ffd700;
+}
+
+.logout-btn {
+    background: #8b4513;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.game-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.game-controls label {
+    color: #ffd700;
+}
+
+.game-controls select, .game-controls input {
+    padding: 8px;
+    background: #3a3a3a;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+    border-radius: 5px;
+}
+
+.game-controls button {
+    padding: 8px 15px;
+    background: #ffd700;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.game-stats {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #3a3a3a;
+    border-radius: 10px;
+}
+
+.stat {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.leaderboard-section {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ffd700;
+}
+
+.leaderboard-section h3 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.leaderboard-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.lb-tab {
+    padding: 5px 15px;
+    background: #3a3a3a;
+    border: none;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.lb-tab.active {
+    background: #ffd700;
+    color: #2d2d2d;
+}
+
+.leaderboard table {
+    width: 100%;
+    color: #ccc;
+    border-collapse: collapse;
+}
+
+.leaderboard th, .leaderboard td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid #555;
+}

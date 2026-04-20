@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сапёр — Игра</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="game-style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h2>💣 Сапёр</h2>
+            <div class="user-info">
+                <span id="current-user"></span>
+                <button id="logout-btn" class="logout-btn">Выйти</button>
+            </div>
+        </div>
+        
+        <div class="game-controls">
+            <div class="difficulty">
+                <label>Сложность:</label>
+                <select id="difficulty">
+                    <option value="easy">Лёгкая (10 мин)</option>
+                    <option value="medium">Средняя (40 мин)</option>
+                    <option value="hard">Сложная (99 мин)</option>
+                </select>
+            </div>
+            <div class="custom-size">
+                <label>Размер поля:</label>
+                <input type="number" id="rows" placeholder="Строки" min="5" max="30" value="9">
+                <span>×</span>
+                <input type="number" id="cols" placeholder="Столбцы" min="5" max="30" value="9">
+                <button id="apply-size-btn">Применить</button>
+            </div>
+            <button id="new-game-btn">🔄 Новая игра</button>
+        </div>
+        
+        <div class="game-stats">
+            <div class="stat">💣 Мин: <span id="mine-count">0</span></div>
+            <div class="stat">⏱ Время: <span id="timer">0</span> сек</div>
+            <div class="stat">🏆 Ходы: <span id="moves">0</span></div>
+        </div>
+        
+        <div id="board" class="board"></div>
+        
+        <div class="leaderboard-section">
+            <h3>🏅 Таблица лидеров</h3>
+            <div class="leaderboard-tabs">
+                <button class="lb-tab active" data-lb="easy">Лёгкая</button>
+                <button class="lb-tab" data-lb="medium">Средняя</button>
+                <button class="lb-tab" data-lb="hard">Сложная</button>
+            </div>
+            <div id="leaderboard" class="leaderboard">
+                <table>
+                    <thead>
+                        <tr><th>Место</th><th>Игрок</th><th>Ходы</th><th>Время</th></tr>
+                    </thead>
+                    <tbody id="leaderboard-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="game-script.js"></script>
+</body>
+</html>
